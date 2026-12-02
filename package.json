@@ -101,5 +101,5 @@
     "coverageDirectory": "../coverage",
     "testEnvironment": "node"
   },
-  "packageManager": "npm@11.21.1"
+  "packageManager": "npm@11.21.3"
 }
